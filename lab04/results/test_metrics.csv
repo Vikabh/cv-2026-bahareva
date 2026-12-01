@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Bengal,0.8966,0.9286,0.9123,28.0,baseline
+Egyptian_Mau,0.9259,0.8929,0.9091,28.0,baseline
+great_pyrenees,1.0,1.0,1.0,28.0,baseline
+havanese,1.0,1.0,1.0,29.0,baseline
+macro,0.9556,0.9554,0.9553,113.0,baseline
+accuracy,0.9558,0.9558,0.9558,113.0,baseline
+Bengal,1.0,0.9286,0.963,28.0,gradual_aug
+Egyptian_Mau,0.9333,1.0,0.9655,28.0,gradual_aug
+great_pyrenees,1.0,1.0,1.0,28.0,gradual_aug
+havanese,1.0,1.0,1.0,29.0,gradual_aug
+macro,0.9833,0.9821,0.9821,113.0,gradual_aug
+accuracy,0.9823,0.9823,0.9823,113.0,gradual_aug
