@@ -1,0 +1,16 @@
+{
+ "variant": 1,
+ "model": "yolo11n.pt",
+ "epochs": 40,
+ "imgsz": 640,
+ "mAP50": 0.9292,
+ "mAP50_95": 0.7393,
+ "precision": 0.8538,
+ "recall": 0.9255,
+ "AP50_95_per_class": {
+  "Bengal": 0.7729,
+  "Egyptian_Mau": 0.7078,
+  "great_pyrenees": 0.8689,
+  "havanese": 0.6076
+ }
+}
